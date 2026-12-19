@@ -1,2 +1,13 @@
 # assets
-JAWS-UG CDK支部がイベントページなどで使う画像の置き場
+
+JAWS-UG CDK支部がイベントページなどで使う画像の置き場。
+
+## 使い方
+
+- 登壇者のプロフィール画像は `speakers/` に置く。ファイル名は登壇者名のローマ字にする（例: `speakers/yokomachi.jpg`）
+- 公開URLは `https://jaws-ug-cdk.github.io/assets/speakers/yokomachi.jpg` の形になる
+- connpass のイベント説明文からは、このURLで画像を参照する
+
+## デプロイ
+
+`main` への push で GitHub Actions が GitHub Pages へデプロイする。
